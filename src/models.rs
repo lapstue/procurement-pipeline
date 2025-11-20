@@ -13,6 +13,7 @@ pub struct SupplierLines {
 #[derive(Deserialize, Serialize, Debug)]
 pub struct TransactionLines {
     pub InvoiceNumber: String,
+    pub Supplier: String,
     pub InvoiceDate: Option<chrono::DateTime<chrono::Utc>>,
     pub DueDate: Option<chrono::DateTime<chrono::Utc>>,
     pub TransactionValueNOK: f32,

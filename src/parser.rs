@@ -41,6 +41,7 @@ pub fn convert_raw_records_to_transaction_lines(raw_records: &Vec<Record>) -> Ve
             key,
             TransactionLines {
                 InvoiceNumber: r.InvoiceNumber.clone(),
+                Supplier: r.Supplier.clone(),
                 InvoiceDate: r.InvoiceDate,
                 DueDate: r.DueDate,
                 TransactionValueNOK: r.TransactionValueNOK,
